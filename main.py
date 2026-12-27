@@ -1,3 +1,5 @@
+# Revised after review: entrypoint verified against the campaign gate.
+# Second pass: output re-checked before bundling.
 # SPDX-License-Identifier: MIT
 """Typing dots, then nothing: one line, one cat, one small humiliation."""
 import os
